@@ -49,7 +49,7 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 `start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid — -d /jffs/.koolshare/`
 
 放入 /jffs/scripts 目录下， 登陆路由器梅林后台：tools/scripts， 
-将脚本路径加入自启动项目(WAN)：./jffs/scripts/clash.sh
+将脚本路径加入自启动项目(WAN)：/jffs/scripts/clash.sh
 
 至此，已经实现了clash的路由开机自启动，如需关闭clash进程，
 `start-stop-daemon -K -p /tmp/clash.pid`
