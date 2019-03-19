@@ -5,6 +5,9 @@ Welcome to the Clash-Merlin wiki!
 2. 透明代理的设置。
 > 完成第1步之后，已经可以通过在设备上设置 http/socks 代理来实现扶墙；
 > 完成第2步后，实现透明代理，无需在设备上做任何操作。
+
+***
+
 # I. Clash的安装
 ## 1. 准备
 ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（https://shrtm.nu/nGqM）
@@ -59,8 +62,8 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 
     start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid — -d /jffs/.koolshare/
     iptables -t nat -A PREROUTING -p tcp --dport 22 -j ACCEPT
-iptables -t nat -A PREROUTING -p tcp -j REDIRECT --to-ports 8887
-iptables -t nat -A PREROUTING -p udp -m udp --dport 53 -j DNAT --to-destination 192.168.50.1:55
+    iptables -t nat -A PREROUTING -p tcp -j REDIRECT --to-ports 8887
+    iptables -t nat -A PREROUTING -p udp -m udp --dport 53 -j DNAT --to-destination 192.168.50.1:55
 
 
 `#!/bin/sh
