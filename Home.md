@@ -10,13 +10,18 @@ Welcome to the Clash-Merlin wiki!
 ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（https://shrtm.nu/nGqM）
 ### 1.1 Clash固件 --- https://shrtm.nu/GFRV
 下载适合你机器的armv版本clash固件，**下载完后建议直接改名clash，简化后续操作。。**
+
 ### 1.2 配置文件 config.yml
-机场提供，或参考 
+机场提供，或参考：
 懒人规则： https://shrtm.nu/mR1W
+
 神机规则：https://shrtm.nu/qcyo
+
 **！！！请确保配置文件无任何问题**
+
 > 做透明代理的话，dns部分 & redir-port & enhance-mode:redir-host 一定要不要注释掉了。
 ![](https://shrtm.nu/avVB)
+
 ### 1.3.Country.mmdb
 ip数据库，clash启动时会自动下载安装，但建议提前自备并上传。
 链接：http://geolite.maxmind.com/download/geoip/database/GeoLite2-Country.tar.gz 
