@@ -37,6 +37,10 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 > 正常情况下，能看到clash的启动log，但关闭ssh工具之后，此进程也会自动关闭，所以请用下面的命令行
 * 启动` ./clash -d . & `或者 `nohup ./clash -d .`
 > 此时即使关闭ssh工具，clash仍旧能在后台运行
+
+至此，你已经可以在设备的Wi-Fi设置上，通过手动填写http代理，或者：
+通过app的socks代理设置，实现扶墙
+
 ### 2.3 设置路由开机自启
 建立 clash.sh 文件， 写入（如有变动，路径改成自己的）：
 `start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid — -d /jffs/.koolshare/`
@@ -44,7 +48,23 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 放入 /jffs/scripts 目录下， 登陆路由器梅林后台：tools/scripts， 
 将脚本路径加入自启动项目(WAN)：./jffs/scripts/clash.sh
 
+至此，已经实现了clash的路由开机自启动，如需关闭clash进程，
+`start-stop-daemon -K -p /tmp/clash.pid`
 ***
 
 
 # II. 透明代理设置
+懒得写了，看图片吧。
+![](https://ws4.sinaimg.cn/large/006tKfTcgy1g186uhz5goj30tw0wuwnr.jpg)
+`start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid — -d /jffs/.koolshare/
+iptables -t nat -A PREROUTING -p tcp --dport 22 -j ACCEPT
+iptables -t nat -A PREROUTING -p tcp -j REDIRECT --to-ports 8887
+iptables -t nat -A PREROUTING -p udp -m udp --dport 53 -j DNAT --to-destination 192.168.50.1:55`
+
+`#!/bin/sh
+/jffs/scripts/clash-iptable.sh`
+
+`chmod +x /jffs/scripts/clash-iptable.sh
+chmod +x /jffs/scripts/firewall-start`
+
+***
