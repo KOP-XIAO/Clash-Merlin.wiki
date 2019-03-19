@@ -46,7 +46,7 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 
 #### 2.3 设置路由开机自启
 建立 clash.sh 文件， 写入（如有变动，路径改成自己的）：
-`start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid — -d /jffs/.koolshare/`
+`start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid —- -d /jffs/.koolshare/`
 
 放入 /jffs/scripts 目录下， 登陆路由器梅林后台：tools/scripts， 
 将脚本路径加入自启动项目(WAN)：/jffs/scripts/clash.sh
