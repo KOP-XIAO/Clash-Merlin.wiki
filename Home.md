@@ -57,7 +57,7 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 
 ## II. 透明代理设置
 懒得写了，看图片吧。
-![](http://t.cn/Exa3iCc)
+![](https://ws1.sinaimg.cn/large/006tKfTcgy1g18c6smth9j30ty0xmn6i.jpg)
 **按需复制粘贴**
 
     start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid —- -d /jffs/.koolshare/
