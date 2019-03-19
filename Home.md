@@ -75,7 +75,10 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 `chmod +x /jffs/scripts/firewall-start`
 
 ***
-其它教程：
+其它参考教程：
+
 Fndroid视频： https://www.youtube.com/watch?v=HnnYl3DFOn0
+
 Raspberry Pi：https://github.com/nkions/clash_raspberrypi
+
 Birkhoff的OpenWrt：https://blog.birkhoff.me/Running-Clash-on-OpenWrt-as-a-transparent-proxy/
