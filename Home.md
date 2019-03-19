@@ -30,11 +30,20 @@ ip数据库，clash启动时会自动下载安装，但建议提前自备并上�
 ## 2. 瞎操作部分
 ### 2.1 上传第一部分的3个文件到路由（Winscp或transmit或者terminal）
 * 建议上传到/jffs/.koolshare/ 路径下；
-### 2.2 ssh工具：win上Putty/Xshell，Mac上如termius 等，
+### 2.2 Clash启动
+ssh工具：win上Putty/Xshell，Mac上如termius 等，
 * 运行权限： chmod +x clash
 * 可以先尝试` ./clash -d .` 确认是否能正常启动clash
-正常情况下，能看到clash的启动log，但关闭ssh工具之后，此进程也会自动关闭，所以请用下面的命令行
+> 正常情况下，能看到clash的启动log，但关闭ssh工具之后，此进程也会自动关闭，所以请用下面的命令行
 * 启动` ./clash -d . & `或者 `nohup ./clash -d .`
-此时即使关闭ssh工具，clash仍旧能在后台运行
+> 此时即使关闭ssh工具，clash仍旧能在后台运行
+### 2.3 设置路由开机自启
+建立 clash.sh 文件， 写入（如有变动，路径改成自己的）：
+`start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid — -d /jffs/.koolshare/`
+
+放入 /jffs/scripts 目录下， 梅林后台：tools/scripts， 将脚本路径加入自启动项目(WAN)：./jffs/scripts/clash.sh
+
+***
+
 
 # II. 透明代理设置
