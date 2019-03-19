@@ -13,6 +13,7 @@ ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（https:/
 
 ### 1.2 配置文件 config.yml
 机场提供，或参考：
+
 懒人规则： https://shrtm.nu/mR1W
 
 神机规则：https://shrtm.nu/qcyo
@@ -32,7 +33,8 @@ ip数据库，clash启动时会自动下载安装，但建议提前自备并上�
 ### 2.2 ssh工具：win上Putty/Xshell，Mac上如termius 等，
 * 运行权限： chmod +x clash
 * 可以先尝试` ./clash -d .` 确认是否能正常启动clash
+正常情况下，能看到clash的启动log，但关闭ssh工具之后，此进程也会自动关闭，所以请用下面的命令行
 * 启动` ./clash -d . & `或者 `nohup ./clash -d .`
-
+此时即使关闭ssh工具，clash仍旧能在后台运行
 
 # II. 透明代理设置
