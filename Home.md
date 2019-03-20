@@ -9,8 +9,8 @@ II. 透明代理的设置。
 ***
 
 ## I. Clash的安装
-### 1. 文件准备
 > ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（https://shrtm.nu/nGqM）
+### 1. 文件准备
 #### 1.1 Clash固件 --- https://github.com/Dreamacro/clash/releases
 下载适合你机器的armv版本clash固件，**下载完后建议直接改名clash，简化后续操作。。**  
 可以用命令行 `uname -a` 查看版本，但不是很准的样子
