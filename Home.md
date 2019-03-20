@@ -1,6 +1,6 @@
 **Welcome to the Clash-Merlin wiki!**
 
-**教程分两部分：**
+**教程分两部分：**  
 I. Clash的安装；  
 II. 透明代理的设置。
 > 完成第1步之后，已经可以通过在设备上设置 http/socks 代理来实现扶墙；  
@@ -9,27 +9,28 @@ II. 透明代理的设置。
 ***
 
 ## I. Clash的安装
-### 1. 准备
+### 1. 文件准备
 ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（https://shrtm.nu/nGqM）
-#### 1.1 Clash固件 --- https://shrtm.nu/GFRV
+#### 1.1 Clash固件 --- https://github.com/Dreamacro/clash/releases
 下载适合你机器的armv版本clash固件，**下载完后建议直接改名clash，简化后续操作。。**
 
 #### 1.2 配置文件 config.yml
 机场提供，或参考：
 
-懒人规则： https://shrtm.nu/mR1W
+懒人规则： https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/LAZY_RULES/clash.yml
 
-神机规则：https://shrtm.nu/qcyo
+神机规则：https://raw.githubusercontent.com/ConnersHua/Profiles/master/Clash/Global.yml
 
 **！！！请确保配置文件无任何问题**
 
-> 做透明代理的话，dns部分 & redir-port & enhance-mode:redir-host 一定要不要注释掉了。
+> 做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host** 一定要不要注释掉了。
 ![](https://shrtm.nu/avVB)
 
 #### 1.3.Country.mmdb
 ip数据库，clash启动时会自动下载安装，但建议提前自备并上传。
 链接：http://geolite.maxmind.com/download/geoip/database/GeoLite2-Country.tar.gz 
 解压并改名 Country.mmdb 
+
 ### 2. 瞎操作部分
 #### 2.1 上传第一部分的3个文件到路由（Winscp或transmit或者terminal）
 * 建议上传到/jffs/.koolshare/ 路径下；
