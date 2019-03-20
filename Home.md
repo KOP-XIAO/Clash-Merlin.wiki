@@ -23,7 +23,7 @@ ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（https:/
 
 **！！！请确保配置文件无任何问题**
 
-> 做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host** 一定要不要注释掉了。
+> 做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host** 一定 **不要/DONOT** 注释掉了。
 ![](https://shrtm.nu/avVB)
 
 #### 1.3.Country.mmdb
