@@ -1,7 +1,7 @@
-Welcome to the Clash-Merlin wiki!
+**Welcome to the Clash-Merlin wiki!**
 
 **教程分两部分：**
-I. Clash的安装；
+I. Clash的安装；  
 II. 透明代理的设置。
 > 完成第1步之后，已经可以通过在设备上设置 http/socks 代理来实现扶墙；  
 > 完成第2步后，实现透明代理，无需在设备上做任何操作。
