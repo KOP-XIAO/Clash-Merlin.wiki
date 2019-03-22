@@ -35,7 +35,7 @@ ip数据库，clash启动时会自动下载安装，但建议提前自备并上�
 #### 2.1 上传第一部分的3个文件到路由（Winscp或transmit或者terminal）
 * 建议上传到/jffs/.koolshare/ 路径下；
 * 运行权限： chmod +x clash  
->（**!!!!如果想直接透明代理的，忽略步骤2.2&2.3，直接进入 II 部分!!!**）  
+>（**!!!!如果想直接透明代理的，可以忽略步骤2.2&2.3，直接进入第 II 部分!!!**）  
 #### 2.2 Clash启动
 ssh工具：win上Putty/Xshell，Mac上如termius 等，
 * 可以先尝试` ./clash -d .` 确认是否能正常启动clash
