@@ -1,42 +1,47 @@
 **Welcome to the Clash-Merlin wiki!**
 
-**教程分两部分：**  
-I. Clash的安装；  
-II. 透明代理的设置。
+**教程分三部分：**  
+> I. Clash的安装；  
+> II. 透明代理的设置；  
+> III. Clash的控制  
 > 完成第1步之后，已经可以通过在设备上设置 http/socks 代理来实现扶墙；  
-> 完成第2步后，实现透明代理，无需在设备上做任何操作。
+> 完成第2步后，实现透明代理，无需在设备上做任何操作；  
+> 第3步，只是提供两个方法方便的去操作调整Clash策略组
 
 ***
-
+## 0. 一句话教程
+**虽然接下来废话很多，但总结下来，基本上就是：  
+把文件准备好-> 放入合适路径->给运行权限，然后重启路由看效果吧**
+***
 ## I. Clash的安装
 > ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（https://shrtm.nu/nGqM）
 ### 1. 文件准备
 #### 1.1 Clash固件 --- https://github.com/Dreamacro/clash/releases
 下载适合你机器的armv版本clash固件，**下载完后建议直接改名clash，简化后续操作。。**  
 可以用命令行 `uname -a` 查看版本，但不是很准的样子
-#### 1.2 配置文件 - config.yml
+#### 1.2 配置文件 -- config.yml
 机场提供，或自己填写，参考：
 
 懒人规则： https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/LAZY_RULES/clash.yml
 
 神机规则：https://raw.githubusercontent.com/ConnersHua/Profiles/master/Clash/Global.yml
 
-**！！！请确保配置文件无任何问题**
+**！！！请确保配置文件无任何问题，并命名config.yml**
 
 > 做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host** 一定 **不要/DONOT** 注释掉了。
 ![](https://shrtm.nu/avVB)
 
 #### 1.3.Country.mmdb
 ip数据库，clash启动时会自动下载安装，但建议提前自备并上传。
-链接：http://geolite.maxmind.com/download/geoip/database/GeoLite2-Country.tar.gz 
+链接：http://geolite.maxmind.com/download/geoip/database/GeoLite2-Country.tar.gz   
 解压并改名 Country.mmdb 
 
 ### 2. 瞎操作部分 
 #### 2.1 上传第一部分的3个文件到路由（Winscp或transmit或者terminal）
-* 建议上传到/jffs/.koolshare/ 路径下；
+* 建议上传到**/jffs/.koolshare/** 路径下；
 * 运行权限： chmod +x clash  
->（**!!!!如果想直接透明代理的，可以忽略步骤2.2&2.3，直接进入第 II 部分!!!**）  
-#### 2.2 Clash启动
+>（**!!!!如果想直接透明代理的，可以忽略步骤 2.2 & 2.3，直接进入第 II 部分!!!**）  
+#### 2.2 Clash启动 (可略过)
 ssh工具：win上Putty/Xshell，Mac上如termius 等，
 * 可以先尝试` ./clash -d .` 确认是否能正常启动clash
 > 正常情况下，能看到clash的启动log，但关闭ssh工具之后，此进程也会自动关闭，所以请用下面的命令行
@@ -46,7 +51,7 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 至此，你已经可以在设备的Wi-Fi设置上，通过手动填写http代理，或者：
 通过app的socks代理设置，实现扶墙
 
-#### 2.3 设置路由开机自启
+#### 2.3 设置路由开机自启 （可略过）
 建立 clash.sh 文件， 写入（如有变动，路径改成自己的）：
 `start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid -- -d /jffs/.koolshare/`
 
@@ -77,9 +82,15 @@ firewall-start: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/firewall-st
     chmod +x /jffs/scripts/firewall-start
 
 ***
+## III. Clash的控制
+### 选择1，Clash官方Dashboard: http://clash.razord.top/#/proxies
+![](https://ws3.sinaimg.cn/large/006tKfTcgy1g1cjbxmaifj31dg0ni7bj.jpg)
+### 选择2，Fndroid 大大的jsbox脚本：https://jsboxbbs.com/d/646-clash
+> 仅限iOS&购买了jsbox软件的用户    
+![](https://ws2.sinaimg.cn/large/006tKfTcgy1g1cjaj88ygj30hy112mzo.jpg)   
 
-`**大家也应该看出来了，基本上，就是把文件准备好，放入合适路径，给运行权限，然后重启路由看效果吧**`
-
+操作过程一样，填入路由ip，以及配置文件里external controller端口：默认6170
+自此，你就可以方便愉快地在此控制Clash地策略组，以及查看log啦
 ***
 
 其它参考教程：
