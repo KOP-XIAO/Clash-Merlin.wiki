@@ -89,7 +89,7 @@ firewall-start: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/firewall-st
 > 仅限iOS&购买了jsbox软件的用户    
 ![](https://ws2.sinaimg.cn/large/006tKfTcgy1g1cjaj88ygj30hy112mzo.jpg)   
 
-操作过程一样，填入路由ip，以及配置文件里external controller端口：默认6170
+操作过程一样，填入路由ip，以及配置文件里external controller端口：默认6170  
 自此，你就可以方便愉快地在此控制Clash地策略组，以及查看log啦
 ***
 
