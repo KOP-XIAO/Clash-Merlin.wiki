@@ -14,7 +14,7 @@
 把文件准备好-> 放入合适路径->给运行权限，然后重启路由看效果吧**
 ***
 ## I. Clash的安装
-> ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（https://shrtm.nu/nGqM）
+> ps. 觉得写的不清楚不精彩的部分，可以参见另外教程（http://bit.ly/2HQfzbh）
 ### 1. 文件准备
 #### 1.1 Clash固件 --- https://github.com/Dreamacro/clash/releases
 下载适合你机器的armv版本clash固件，**下载完后建议直接改名clash，简化后续操作。。**  
