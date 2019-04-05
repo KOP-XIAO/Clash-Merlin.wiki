@@ -41,10 +41,11 @@ ip数据库，clash启动时会自动下载安装，但建议提前自备并上�
 * 建议上传到**/jffs/.koolshare/** 路径下；
 * 运行权限： chmod +x clash  
 >（**!!!!如果想直接透明代理的，可以忽略步骤 2.2 & 2.3，直接进入第 II 部分!!!**）  
-#### 2.2 Clash启动 (可略过)
+#### 2.2 Clash启动测试 (可略过)
 ssh工具：win上Putty/Xshell，Mac上如termius 等，
 * 可以先尝试` ./clash -d .` 确认是否能正常启动clash
-> 正常情况下，能看到clash的启动log，但关闭ssh工具之后，此进程也会自动关闭，所以请用下面的命令行
+> 正常情况下，能看到clash的启动log（前提是配置文件中log-level不是silent），  
+但关闭ssh工具之后，此进程也会自动关闭，所以请用下面的命令行  
 * 启动` ./clash -d . & `或者 `nohup ./clash -d .`
 > 此时即使关闭ssh工具，clash仍旧能在后台运行
 
@@ -63,22 +64,36 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 ***
 
 ## II. 透明代理设置
-懒得写了，看图片吧。
-![](https://ws1.sinaimg.cn/large/006tKfTcgy1g18c6smth9j30ty0xmn6i.jpg)
+懒得写了，看图片吧。  
+
+![](https://ws2.sinaimg.cn/large/006tNc79ly1g1rl1cdrmrj30mk0tcgqn.jpg)  
 **按需复制粘贴,或者直接下载**  
 iptable.sh: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/clash-iptable.sh  
 firewall-start: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/firewall-start  
 
+    #Clash  
     start-stop-daemon -S -b -x /jffs/.koolshare/clash -m -p /tmp/clash.pid -- -d /jffs/.koolshare/
-    iptables -t nat -A PREROUTING -p tcp --dport 22 -j ACCEPT
-    iptables -t nat -A PREROUTING -p tcp -j REDIRECT --to-ports 8887
-    iptables -t nat -A PREROUTING -p udp -m udp --dport 53 -j DNAT --to-destination 192.168.50.1:55
+    # ports redirect for clash except port 22 for ssh connection  
+    iptables -t nat -A PREROUTING -p tcp --dport 22 -j ACCEPT  
+    #new  
+    iptables -t nat -N CLASH  
+    #Lan related  
+    iptables -t nat -A CLASH -d 192.168.0.0/16 -j RETURN  
+    #redirect to Clash  
+    iptables -t nat -A CLASH -p tcp -j REDIRECT --to-ports 8887   
+    iptables -t nat -A PREROUTING -j CLASH  
+    # dnsmasq to clash dns
+    iptables -t nat -A PREROUTING -p udp -m udp --dport 53 -j DNAT --to-destination 192.168.50.1:55  
+
 
 
     #!/bin/sh
     /jffs/scripts/clash-iptable.sh
 
-    chmod +x /jffs/scripts/clash-iptable.sh
+------------------------------
+运行权限：  
+
+    chmod +x /jffs/scripts/clash-iptable.sh  
     chmod +x /jffs/scripts/firewall-start
 
 ***
