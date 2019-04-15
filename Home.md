@@ -96,6 +96,8 @@ firewall-start: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/firewall-st
     chmod +x /jffs/scripts/clash-iptable.sh  
     chmod +x /jffs/scripts/firewall-start
 
+然后, 梅林后台里把 firewall-start 加入自启动(WAN）, 之前clash单独的自启动可以丢了。  
+
 ***
 ## III. Clash的控制
 ### 选择1，Clash官方Dashboard: http://clash.razord.top/#/proxies
