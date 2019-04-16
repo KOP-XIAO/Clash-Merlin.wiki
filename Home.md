@@ -39,7 +39,7 @@ ip数据库，clash启动时会自动下载安装，但建议提前自备并上�
 ### 2. 瞎操作部分 
 #### 2.1 上传第一部分的3个文件到路由（Winscp或transmit或者terminal）
 * 建议上传到**/jffs/.koolshare/** 路径下；
-* 运行权限： chmod +x clash  
+* 运行权限（Putty 或 terminal 连接上路由，命令行输入）： ` chmod +x clash  ` 
 >（**!!!!如果想直接透明代理的，可以忽略步骤 2.2 & 2.3，直接进入第 II 部分!!!**）  
 #### 2.2 Clash启动测试 (可略过)
 ssh工具：win上Putty/Xshell，Mac上如termius 等，
@@ -91,13 +91,13 @@ firewall-start: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/firewall-st
     /jffs/scripts/clash-iptable.sh
 
 ------------------------------
-运行权限：  
+运行权限（ssh 工具内输入）：  
 
     chmod +x /jffs/scripts/clash-iptable.sh  
     chmod +x /jffs/scripts/firewall-start
 
-然后, 梅林后台里把 firewall-start 加入自启动(WAN）, 之前clash单独的自启动可以丢了。  
-
+然后, 梅林后台里把 firewall-start 加入自启动(WAN）, 之前clash单独的自启动可以丢了。    
+![](https://ws1.sinaimg.cn/large/006tNc79gy1g24a30s3gpj31gv0u00zb.jpg)
 ***
 ## III. Clash的控制
 ### 选择1，Clash官方Dashboard: http://clash.razord.top/#/proxies
@@ -106,8 +106,8 @@ firewall-start: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/firewall-st
 > 仅限iOS&购买了jsbox软件的用户    
 ![](https://ws2.sinaimg.cn/large/006tKfTcgy1g1cjaj88ygj30hy112mzo.jpg)   
 
-操作过程一样，填入路由ip，以及配置文件里external controller端口：默认6170  
-自此，你就可以方便愉快地在此控制Clash地策略组，以及查看log啦
+**操作过程一样，填入路由ip，以及配置文件(第一步中的config.yml)里external controller端口：默认6170  **
+**自此，你就可以方便愉快地在此控制Clash地策略组，以及查看log啦**
 ***
 
 其它参考教程：
