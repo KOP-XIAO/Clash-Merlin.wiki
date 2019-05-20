@@ -31,7 +31,7 @@
 
 **！！！请确保配置文件无任何问题，并命名config.yml**
 
-做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host/fake-ip ** 一定 **不要/DONOT** 注释掉了。    
+做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host/fake-ip** 一定要写上。    
 > **两种模式：（redir-host 或者 fake-ip）**  
 `enhance-mode: fake-ip  `    
 关于 fake-ip 的介绍，可以参照Fndroid 大的说明 （http://t.cn/E9yTnM7）   
@@ -114,7 +114,7 @@ firewall-start: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/firewall-st
 > 仅限iOS&购买了jsbox软件的用户    
 ![](https://ws2.sinaimg.cn/large/006tKfTcgy1g1cjaj88ygj30hy112mzo.jpg)   
 
-**操作过程一样，填入路由ip，以及配置文件(第一步中的config.yml)里external controller端口：默认6170  **  
+**操作过程一样，填入路由ip，以及配置文件(第一步中的config.yml)里external controller端口：默认6170**  
 
 **自此，你就可以方便愉快地在此控制Clash地策略组，以及查看log啦**
 
