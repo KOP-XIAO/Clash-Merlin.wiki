@@ -1,5 +1,8 @@
-**Welcome to the Clash-Merlin wiki!**
+**Welcome to the Clash-Merlin wiki!**    
 
+更新说明： 
+> 2019-05-20：增加 fake-ip 部分
+----------------
 **教程分三部分：**  
 > I. Clash的安装；  
 > II. 透明代理的设置；  
@@ -28,7 +31,12 @@
 
 **！！！请确保配置文件无任何问题，并命名config.yml**
 
-> 做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host** 一定 **不要/DONOT** 注释掉了。
+做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host/fake-ip ** 一定 **不要/DONOT** 注释掉了。    
+> **两种模式：（redir-host 或者 fake-ip）**  
+`enhance-mode: fake-ip  `    
+关于 fake-ip 的介绍，可以参照Fndroid 大的说明 （http://t.cn/E9yTnM7）   
+其余操作一样       
+
 ![](https://shrtm.nu/avVB)
 
 #### 1.3.Country.mmdb
