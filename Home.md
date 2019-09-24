@@ -22,14 +22,14 @@
 #### 1.1 Clash固件 --- https://github.com/Dreamacro/clash/releases
 下载适合你机器的armv版本clash固件，**下载完** 解压缩 **后建议直接改名clash，简化后续操作。。**  
 > 可以用命令行 `uname -a` 查看合适的固件版本，但不是很准的样子(68U是 armv5)
-#### 1.2 配置文件 -- config.yml
+#### 1.2 配置文件 -- config.yaml（最新版本建议换成 yaml 后缀）
 机场提供，或自己填写，参考：
 
 懒人规则： https://github.com/Hackl0us/SS-Rule-Snippet/blob/master/LAZY_RULES/clash.yml
 
-神机规则：https://raw.githubusercontent.com/ConnersHua/Profiles/master/Clash/Global.yml
+神机规则：https://raw.githubusercontent.com/ConnersHua/Profiles/master/Clash/Pro.yaml
 
-**！！！请确保配置文件无任何问题，并命名config.yml**
+**！！！请确保配置文件无任何问题，并命名config.yaml**
 
 做透明代理的话，**dns部分 & redir-port & enhance-mode:redir-host/fake-ip** 一定要写上。    
 > **两种模式：（redir-host 或者 fake-ip）**  
@@ -37,7 +37,7 @@
 关于 fake-ip 的介绍，可以参照Fndroid 大的说明 （http://t.cn/E9yTnM7）   
 其余操作一样       
 
-![](https://shrtm.nu/avVB)
+![](https://ws4.sinaimg.cn/large/006tKfTcgy1g185zcnh9mj30zk0qyacy.jpg)
 
 #### 1.3.Country.mmdb
 ip数据库，clash启动时会自动下载安装，但建议提前自备并上传。
