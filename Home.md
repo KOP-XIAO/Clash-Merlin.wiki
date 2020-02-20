@@ -74,7 +74,7 @@ ssh工具：win上Putty/Xshell，Mac上如termius 等，
 ## II. 透明代理设置
 懒得写了，看图片吧。  
 
-![](https://ws2.sinaimg.cn/large/006tNc79ly1g1t4kodmlfj30to0zi44i.jpg)  
+![](https://tva1.sinaimg.cn/large/0082zybpgy1gc2tl2gsg1j30tu1ay4d3.jpg)  
 **按需复制粘贴,或者直接下载**  
 iptable.sh: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/clash-iptable.sh  
 firewall-start: https://github.com/KOP-XIAO/Clash-Merlin/blob/master/firewall-start  
